@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "strengths": "Strengths",
+    "contacts": "Contacts"
+  },
+
+  "hero": {
+    "badge": "B2B Solutions 2026",
+    "title": "Fast, reliable and tailored solutions.",
+    "description": "We support companies with efficient B2B services and a certified network.",
+    "ctaPrimary": "Contact us",
+    "ctaSecondary": "Services"
+  },
+
+  "about": {
+    "tag": "ABOUT",
+    "title": "A solid B2B partner",
+    "text1": "We provide concrete and fast solutions.",
+    "text2": "We operate with structure and reliability."
+  },
+
+  "services": {
+    "tag": "SERVICES",
+    "title": "What we offer",
+    "distribution": {
+      "title": "Distribution",
+      "description": "Supply chain management"
+    },
+    "logistics": {
+      "title": "Logistics",
+      "description": "Fast shipping solutions"
+    },
+    "consulting": {
+      "title": "Consulting",
+      "description": "Technical support"
+    },
+    "support": {
+      "title": "Support",
+      "description": "Continuous assistance"
+    }
+  },
+
+  "cta": {
+    "title": "Let’s talk about your project",
+    "button": "Contact us"
+  },
+
+  "contact": {
+    "admin": "Administration",
+    "commercial": "Commercial"
+  }
+}

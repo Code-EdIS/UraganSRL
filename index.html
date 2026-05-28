@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Uragan SRL</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/animations.css">
+
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+
+<body class="scrollBehavior-smooth">
+
+<div class="background-glow bg-1"></div>
+<div class="background-glow bg-2"></div>
+
+<div id="progress-bar"></div>
+
+<header class="navbar">
+  <div class="container-custom nav-content">
+
+    <a href="./index.html" class="logo">URAGAN</s>
+
+    <nav class="desktop-nav">
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#services" data-i18n="nav.services"></a>
+      <a href="./contact.html" data-i18n="nav.contacts"></a>
+    </nav>
+
+    <div class="lang-switcher">
+      <button data-lang="it" class="lang-btn active">IT</button>
+      <button data-lang="en" class="lang-btn">EN</button>
+    </div>
+
+  </div>
+</header>
+
+<section class="hero-section">
+  <div class="container-custom hero-grid">
+
+    <div class="hero-content reveal">
+      <span class="badge" data-i18n="hero.badge"></span>
+
+      <h1 data-i18n="hero.title"></h1>
+      <p data-i18n="hero.description"></p>
+
+      <div class="hero-buttons">
+        <a href="./contact.html" class="btn-primary" data-i18n="hero.ctaPrimary"></a>
+        <a href="#services" class="btn-secondary" data-i18n="hero.ctaSecondary"></a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal-delay">
+      <div class="storm-core"></div>
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container-custom">
+
+    <span class="section-tag" data-i18n="about.tag"></span>
+    <h2 data-i18n="about.title"></h2>
+
+    <p data-i18n="about.text1"></p>
+    <p data-i18n="about.text2"></p>
+
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="container-custom">
+
+    <div class="section-heading">
+      <span class="section-tag" data-i18n="services.tag"></span>
+      <h2 data-i18n="services.title"></h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <h3 data-i18n="services.distribution.title"></h3>
+        <p data-i18n="services.distribution.description"></p>
+      </div>
+
+      <div class="service-card">
+        <h3 data-i18n="services.logistics.title"></h3>
+        <p data-i18n="services.logistics.description"></p>
+      </div>
+
+      <div class="service-card">
+        <h3 data-i18n="services.consulting.title"></h3>
+        <p data-i18n="services.consulting.description"></p>
+      </div>
+
+      <div class="service-card">
+        <h3 data-i18n="services.support.title"></h3>
+        <p data-i18n="services.support.description"></p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container-custom cta-box reveal">
+    <h2 data-i18n="cta.title"></h2>
+    <a href="./contact.html" class="btn-primary" data-i18n="cta.button"></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container-custom footer-grid">
+
+    <div>
+      <h3>URAGAN SRL</h3>
+    </div>
+
+    <div>
+      <p>amministrazione@uragansrl.net</p>
+      <p>commerciale@uragansrl.net</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

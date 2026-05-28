@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "about": "Chi siamo",
+    "services": "Servizi",
+    "strengths": "Punti di forza",
+    "contacts": "Contatti"
+  },
+
+  "hero": {
+    "badge": "Soluzioni B2B 2026",
+    "title": "Soluzioni rapide, affidabili e su misura.",
+    "description": "Supportiamo aziende con servizi B2B efficienti e una rete certificata.",
+    "ctaPrimary": "Contattaci",
+    "ctaSecondary": "Servizi"
+  },
+
+  "about": {
+    "tag": "CHI SIAMO",
+    "title": "Un partner solido nel B2B",
+    "text1": "Offriamo soluzioni concrete e rapide.",
+    "text2": "Lavoriamo con metodo e affidabilità."
+  },
+
+  "services": {
+    "tag": "SERVIZI",
+    "title": "Cosa offriamo",
+    "distribution": {
+      "title": "Distribuzione",
+      "description": "Forniture e gestione rete"
+    },
+    "logistics": {
+      "title": "Logistica",
+      "description": "Spedizioni rapide"
+    },
+    "consulting": {
+      "title": "Consulenza",
+      "description": "Supporto tecnico"
+    },
+    "support": {
+      "title": "Assistenza",
+      "description": "Supporto continuo"
+    }
+  },
+
+  "cta": {
+    "title": "Parliamo del tuo progetto",
+    "button": "Contattaci"
+  },
+
+  "contact": {
+    "admin": "Amministrazione",
+    "commercial": "Commerciale"
+  }
+}
