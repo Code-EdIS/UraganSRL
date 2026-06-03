@@ -6,6 +6,11 @@
 
   <title>Uragan SRL</title>
 
+  <link rel="icon" href="./assets/UraganLogo.png" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/UraganLogo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/UraganLogo.png">
+  <link rel="apple-touch-icon" href="./assets/UraganLogo.png">
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
 
@@ -27,7 +32,9 @@
 <header class="navbar">
   <div class="container-custom nav-content">
 
-    <a href="./index.html" class="logo">URAGAN</s>
+    <a href="./index.html" class="logo">
+      <img src="./assets/UraganLogo.png" alt="Logo" class="w-[9rem]">
+    </a>
 
     <nav class="desktop-nav">
       <a href="#about" data-i18n="nav.about"></a>
@@ -59,7 +66,9 @@
     </div>
 
     <div class="hero-visual reveal-delay">
-      <div class="storm-core"></div>
+      <div class="flex items-center justify-center storm-core">
+        <img src="./assets/UraganLogo.png" alt="Logo" class=" w-[9rem] storm-logo">
+      </div>
       <div class="ring ring-1"></div>
       <div class="ring ring-2"></div>
       <div class="ring ring-3"></div>
@@ -118,7 +127,7 @@
 <section class="cta-section">
   <div class="container-custom cta-box reveal">
     <h2 data-i18n="cta.title"></h2>
-    <a href="./contact.html" class="btn-primary" data-i18n="cta.button"></a>
+    <a href="./contact.html" class="btn-primary btn-contact" data-i18n="cta.button"></a>
   </div>
 </section>
 
@@ -126,8 +135,10 @@
   <div class="container-custom footer-grid">
 
     <div>
-      <h3>URAGAN SRL</h3>
+      <img src="./assets/UraganLogo.png" alt="Logo" class="w-[9rem]">
     </div>
+
+    <p data-i18n="footer.pIva"></p>
 
     <div>
       <p>amministrazione@uragansrl.net</p>

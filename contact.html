@@ -6,6 +6,13 @@
 
   <title>Contatti</title>
 
+  <link rel="icon" href="./assets/UraganLogo.png" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/UraganLogo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/UraganLogo.png">
+  <link rel="apple-touch-icon" href="./assets/UraganLogo.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
   <script src="./js/i18n.js" defer></script>
   <script src="./js/main.js" defer></script>
 
@@ -18,7 +25,9 @@
 <header class="navbar">
   <div class="container-custom nav-content">
 
-    <div class="logo">URAGAN</div>
+    <a href="./index.html">
+      <img src="./assets/UraganLogo.png" alt="Logo" class="w-[9rem]">
+    </a>
 
     <div class="lang-switcher">
       <button data-lang="it" class="lang-btn active">IT</button>
@@ -30,28 +39,37 @@
 
 <section class="contact-page">
 
-  <div class="container-custom contact-grid">
+  <div class="container-custom"> 
 
-    <div class="contact-card">
-      <h3 data-i18n="contact.admin"></h3>
+  <div class="contact-cta reveal">
+    <h2 data-i18n="contactPage.title"></h2>
+    <p data-i18n="contactPage.subtitle"></p>
+  </div>
+    
+    <div class="contact-grid">
 
-      <a href="mailto:amministrazione@uragansrl.net"> Email</a>
+      <div class="contact-card">
+        <h3 data-i18n="contact.admin"></h3>
 
-      <a target="_blank"
-        href="https://mail.google.com/mail/?view=cm&fs=1&to=amministrazione@uragansrl.net">
-        Gmail
-      </a>
-    </div>
+        <a href="mailto:amministrazione@uragansrl.net"> Email</a>
 
-    <div class="contact-card">
-      <h3 data-i18n="contact.commercial"></h3>
+        <a target="_blank"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=amministrazione@uragansrl.net">
+          Gmail
+        </a>
+      </div>
 
-      <a href="mailto:commerciale@uragansrl.net"> Email</a>
+      <div class="contact-card">
+        <h3 data-i18n="contact.commercial"></h3>
 
-      <a target="_blank"
-        href="https://mail.google.com/mail/?view=cm&fs=1&to=commerciale@uragansrl.net">
-        Gmail
-      </a>
+        <a href="mailto:commerciale@uragansrl.net"> Email</a>
+
+        <a target="_blank"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=commerciale@uragansrl.net">
+          Gmail
+        </a>
+      </div>
+
     </div>
 
   </div>

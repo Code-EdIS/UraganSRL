@@ -50,5 +50,14 @@
   "contact": {
     "admin": "Administration",
     "commercial": "Commercial"
-  }
+  },
+
+  "footer": { 
+    "pIva":"VAT number: 1779932100"
+  },
+
+  "contactPage": {
+  "title": "Get in touch with us",
+  "subtitle": "Choose the right department and contact us in the fastest way. We respond quickly to both commercial and administrative requests."
+}
 }

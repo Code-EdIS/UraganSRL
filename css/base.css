@@ -1,5 +1,5 @@
 :root {
-  --bg: #f8fbff;
+  --bg: #edf3f8;
   --text: #0f172a;
   --primary: #38bdf8;
   --secondary: #6366f1;
@@ -109,17 +109,17 @@ body {
 }
 
 /* =========================
-   ABOUT (CHI SIAMO FIX)
+   ABOUT
 ========================= */
 #about {
   width: 100%;
-  background: white;
+  background: #f5f7fa;
   padding: 100px 0;
 }
 
 #about .container-custom {
   background: white;
-  padding: 60px;
+  padding: 1rem;
   border-radius: 30px;
   box-shadow: 0 20px 60px rgba(0,0,0,.06);
 }
@@ -151,18 +151,101 @@ body {
   height: 180px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  animation: pulse 5s infinite;
+  mix-blend-mode: screen;
+
+  animation: corePulse 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* =========================
+   CORE PULSE (diverso dai ring)
+========================= */
+@keyframes corePulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(56,189,248,0.0);
+    filter: brightness(1);
+  }
+
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 40px rgba(56,189,248,0.35);
+    filter: brightness(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(56,189,248,0.0);
+    filter: brightness(1);
+  }
 }
 
 .ring {
   position: absolute;
   border-radius: 50%;
   border: 1px solid rgba(56,189,248,.35);
+  transform-origin: center;
 }
 
-.ring-1 { width: 260px; height: 260px; }
-.ring-2 { width: 360px; height: 360px; }
-.ring-3 { width: 460px; height: 460px; }
+/* =========================
+   ANIMAZIONE BASE
+========================= */
+@keyframes ringPulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: scale(0.95);
+    opacity: 0.2;
+  }
+}
+
+/* =========================
+   RING ESTERNO (parte prima)
+========================= */
+.ring-3 {
+  width: 460px;
+  height: 460px;
+
+  animation: ringPulse 3s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+/* =========================
+   RING MEDIO
+========================= */
+.ring-2 {
+  width: 360px;
+  height: 360px;
+
+  animation: ringPulse 3s ease-in-out infinite;
+  animation-delay: 0.4s;
+}
+
+/* =========================
+   RING INTERNO
+========================= */
+.ring-1 {
+  width: 260px;
+  height: 260px;
+
+  animation: ringPulse 3s ease-in-out infinite;
+  animation-delay: 0.8s;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer{
+  padding: 1rem;
+}
 
 /* =========================
    GRIDS
@@ -173,6 +256,11 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 25px;
+}
+
+.footer-grid{
+  justify-items: space-between;
+  align-items: center;
 }
 
 /* =========================
@@ -219,6 +307,10 @@ body {
   justify-content: center;
 }
 
+.btn-contact{
+  margin-top: 1.5rem;
+}
+
 .btn-primary {
   background: linear-gradient(135deg, var(--primary), var(--secondary));
   color: white;
@@ -245,6 +337,25 @@ body {
 /* =========================
    CONTACT CARD 
 ========================= */
+
+.contact-cta {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.contact-cta p {
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.75;
+  font-size: 1.05rem;
+}
+
 .contact-card {
   position: relative;
 

@@ -50,5 +50,14 @@
   "contact": {
     "admin": "Amministrazione",
     "commercial": "Commerciale"
+  },
+  
+  "footer": { 
+    "pIva":"P.Iva: 1779932100"
+  },
+
+  "contactPage": {
+    "title": "Mettiamoci in contatto",
+    "subtitle": "Scegli il reparto giusto e contattaci nel modo più veloce. Rispondiamo in tempi rapidi per richieste commerciali e amministrative."
   }
 }
